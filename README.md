@@ -5,7 +5,11 @@
 [![Downloads](https://img.shields.io/pypi/dm/textstat?logo=pypi&logoColor=white)](https://pypistats.org/packages/textstat)
 
 **Textstat is an easy to use library to calculate statistics from text. It helps determine readability, complexity, and grade level.**
-
+> **Note**
+>
+> This repository is a fork of the original `textstat` project and includes
+> an additional German easy-word resource for the Spache and Dale-Chall
+> readability formulas.
 <p align="center">
   <img width="100%" src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&h=400&q=80">
 </p>
@@ -108,6 +112,23 @@ for other languages listed below.
 |-----------------------------|----|----|----|----|----|----|----|----|
 | flesch_reading_ease         | ✔  | ✔  | ✔  | ✔  | ✔  | ✔  |    | ✔  |
 | gunning_fog                 | ✔  |    |    |    |    |    | ✔  |    |
+
+### German Easy-Word Resource
+
+This fork extends `textstat` with a German easy-word resource
+(`textstat/resources/de/easy_words.txt`).
+
+The resource is a German translation and manual adaptation of the original
+English easy-word list used by the Spache and Dale-Chall readability formulas.
+
+No changes have been made to the underlying readability algorithms. The
+resource enables these formulas to be applied to German texts via
+
+```python
+textstat.set_lang("de")
+```
+
+This German resource is not part of the original `textstat` project.
 
 #### Spanish-specific tests
 The following functions are specifically designed for spanish language.

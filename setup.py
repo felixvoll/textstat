@@ -4,11 +4,11 @@ from io import open
 setup(
     name="textstat",
     packages=find_packages(),
-    version="0.7.12",
+    version="0.7.12.post1",
     description="Calculate statistical features from text",
     author="Shivam Bansal, Chaitanya Aggarwal",
     author_email="shivam5992@gmail.com",
-    url="https://github.com/textstat/textstat",
+    url="https://github.com/felixvoll/textstat",
     long_description=open("README.md", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
     package_data={"": ["easy_word_list"]},
