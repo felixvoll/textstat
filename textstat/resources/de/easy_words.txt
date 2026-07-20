@@ -358,6 +358,7 @@ danksagung
 dann
 darlehen
 darunter
+das
 das ist
 dasselbe
 datei
@@ -371,6 +372,7 @@ deine
 deins
 den
 denken
+der
 dezember
 diagramm
 diamant
