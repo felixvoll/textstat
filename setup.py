@@ -2,10 +2,10 @@ from setuptools import setup, find_packages
 from io import open
 
 setup(
-    name="textstat",
+    name="textstat-de-support",
     packages=find_packages(),
     version="0.7.12.post1",
-    description="Calculate statistical features from text",
+    description="textstat fork with German easy-word list",
     author="Shivam Bansal, Chaitanya Aggarwal",
     author_email="shivam5992@gmail.com",
     url="https://github.com/felixvoll/textstat",
