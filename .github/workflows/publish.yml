@@ -41,7 +41,7 @@ jobs:
 
     environment:
       name: pypi
-      url: https://pypi.org/p/textstat-de-support
+      url: https://pypi.org/p/textstat-ttlab
 
     permissions:
       id-token: write
