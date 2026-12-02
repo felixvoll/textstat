@@ -16,4 +16,4 @@ ipython = "*"
 pytest = "*"
 wheel = "*"
 twine = "*"
-textstat = {file = "."}
+"textstat-ttlab" = {file = "."}

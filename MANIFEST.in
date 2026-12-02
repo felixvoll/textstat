@@ -2,7 +2,7 @@ include README.md
 
 global-exclude **/*.pyc
 
-graft textstat/resources
-graft textstat/backend
+graft textstat_ttlab/resources
+graft textstat_ttlab/backend
 
-recursive-include textstat *.py
+recursive-include textstat_ttlab *.py

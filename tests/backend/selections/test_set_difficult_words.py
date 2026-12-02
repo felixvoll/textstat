@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 from .. import resources
-from textstat.backend import selections
+from textstat_ttlab.backend import selections
 
 
 @pytest.mark.parametrize(

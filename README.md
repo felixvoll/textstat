@@ -21,7 +21,7 @@
 ## Usage
 
 ```python
->>> import textstat
+>>> import textstat_ttlab as textstat
 
 >>> test_data = (
     "Playing games has always been thought to be important to "
@@ -116,7 +116,7 @@ for other languages listed below.
 ### German Easy-Word Resource
 
 This fork extends `textstat` with a German easy-word resource
-(`textstat/resources/de/easy_words.txt`).
+(`textstat_ttlab/resources/de/easy_words.txt`).
 
 The resource is a German translation and manual adaptation of the original
 English easy-word list used by the Spache and Dale-Chall readability formulas.

@@ -33,7 +33,7 @@ jobs:
 
       - name: Check code spelling
         run: |
-          pipenv run codespell -L paket,nd --skip=./textstat/resources/**/easy_words.txt,./build/*,./textstat.egg-info/*,./.git/*,./tests/* --exclude-file=.codespellignorelines
+          pipenv run codespell -L paket,nd --skip=./textstat_ttlab/resources/**/easy_words.txt,./build/*,./textstat.egg-info/*,./.git/*,./tests/* --exclude-file=.codespellignorelines
 
       - name: Lint with flake8
         run: |

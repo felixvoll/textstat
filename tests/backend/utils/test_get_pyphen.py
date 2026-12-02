@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pyphen import Pyphen  # type: ignore
 import pytest
-from textstat.backend import utils
+from textstat_ttlab.backend import utils
 
 
 @pytest.mark.parametrize(

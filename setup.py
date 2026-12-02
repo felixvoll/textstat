@@ -3,15 +3,19 @@ from io import open
 
 setup(
     name="textstat-ttlab",
-    packages=find_packages(),
-    version="0.7.12.post1",
+    packages=find_packages(
+    include=["textstat_ttlab", "textstat_ttlab.*"]
+    ),
+    version="0.7.12.post2",
     description="textstat fork with German easy-word list",
     author="Shivam Bansal, Chaitanya Aggarwal",
     author_email="shivam5992@gmail.com",
     url="https://github.com/felixvoll/textstat",
     long_description=open("README.md", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
-    package_data={"": ["easy_word_list"]},
+    package_data={
+    "textstat_ttlab": ["resources/*/easy_words.txt"]
+    },
     include_package_data=True,
     install_requires=["pyphen", "nltk", "setuptools"],
     license="MIT",

@@ -13,7 +13,7 @@ if sys.version_info < (3, 9):
         return {
             ln.decode("utf-8").strip()
             for ln in pkg_resources.resource_stream(
-                "textstat",
+                "textstat_ttlab",
                 f"resources/{lang_root}/easy_words.txt",
             )
         }
@@ -21,7 +21,7 @@ else:
     import importlib.resources as importlib_resources
 
     def _set_words(lang_root: str) -> set[str]:
-        ref = importlib_resources.files("textstat").joinpath(
+        ref = importlib_resources.files("textstat_ttlab").joinpath(
             f"resources/{lang_root}/easy_words.txt"
         )
         with ref.open("r", encoding="utf-8") as f:

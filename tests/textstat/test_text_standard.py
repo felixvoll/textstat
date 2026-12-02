@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import pytest
-from textstat import textstat
+from textstat_ttlab import textstat
 from ..backend import resources
 
 

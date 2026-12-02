@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import pytest
-from textstat.backend import transformations
+from textstat_ttlab.backend import transformations
 from .. import resources
 
 

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from textstat.backend import metrics
+from textstat_ttlab.backend import metrics
 from .. import resources
 
 

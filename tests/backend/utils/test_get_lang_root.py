@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import pytest
-from textstat.backend import utils
+from textstat_ttlab.backend import utils
 
 
 @pytest.mark.parametrize(
