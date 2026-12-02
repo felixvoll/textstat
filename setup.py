@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 from io import open
 
 setup(
-    name="textstat-de-support",
+    name="textstat-ttlab",
     packages=find_packages(),
     version="0.7.12.post1",
     description="textstat fork with German easy-word list",
